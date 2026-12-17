@@ -1,53 +1,44 @@
+# See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
-  # id: ubcgif-YEAR-AUTHORS-CONFERENCE
-  # title: TITLE
-  # description: DESCRIPTION
+  id: ubcgif-2026-deleersnyder-heagy-agu
+  title: 'Fast approach to model anomalies for MT'
+  subtitle: 'Balancing accuracy and computational cost with an analytical reference'
+  description: 'Calibrating a coarse 3D MT simulation with an analytical reference so that a 10,784-cell mesh fits within noise at all frequencies.'
   authors:
-    # - name: AUTHOR 1
-    #   email: EMAIL
-    #   corresponding: true
-    #   orcid: ORCID
-    #   affiliation:
-    #     id: ubc
-    #     name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia
-    # - name: Lindsey J. Heagy
-    #   email: lheagy@eoas.ubc.ca
-    #   corresponding: true
-    #   orcid: 0000-0002-1551-5926
-    #   affiliation: ubc
-    # - name: Douglas W. Oldenburg
-    #   affiliation: ubc
-    #   email: doug@eos.ubc.ca
-    #   orcid: 0000-0002-4327-2124
-  # banner: banner.png
+    - name: Wouter Deleersnyder
+      email: wdls@eoas.ubc.ca
+      orcid: 0000-0003-4481-1801
+      corresponding: true
+      affiliation: ubc
+    - name: Lindsey J. Heagy
+      email: lheagy@eoas.ubc.ca
+      orcid: 0000-0002-1551-5926
+      corresponding: false
+      affiliation: ubc
+  affiliations:
+    - id: ubc
+      name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia, Canada
   thumbnail: thumbnail.png
-  # subject: Electromagnetics
   venue:
-    # title: CONFERENCE NAME
-    # url: CONFERENCE URL
+    title: 'AGU26 Annual Meeting, GeoBurst GP42A-05'
+    url: https://www.agu.org/annual-meeting
+  date: 2026-12-10
   # license: CC-BY-4.0
   # open_access: true
   # doi: DOI
-  # date: YYYY-MM-DD
-  abbreviations:
-    # DC: direct current
-    # EM: electromagnetics
-  # github:
-  # bibliography: []
-  # keywords:
-  #   - Controlled source electromagnetics (CSEM)
-  #   - Downhole methods
-  #   - Numerical modelling
-  #   - Electrical properties
-  #   - Magnetic properties
+  # github: https://github.com/ubcgif/2026-deleersnyder-heagy-agu-coarse-mesh-mt
+  bibliography:
+    - references.bib
+  keywords:
+    - Magnetotellurics
+    - Forward modelling
+    - Coarse mesh
+    - Analytical reference
+    - Calibration
 site:
   template: article-theme
   actions:
-    # - title: pdf
-    #   url: ARTICLE-NAME.pdf
-    #   static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
-  # domains: []
+    - title: slides
+      url: presentation/AGU26_GP42A-05_GeoBurst_Deleersnyder.pdf
+      static: true

@@ -36,9 +36,8 @@ project:
     - Coarse mesh
     - Analytical reference
     - Calibration
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: slides
       url: presentation/AGU26_GP42A-05_GeoBurst_Deleersnyder.pdf
-      static: true
+site:
+  template: article-theme
